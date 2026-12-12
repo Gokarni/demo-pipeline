@@ -10,7 +10,7 @@ spec:
       app: nginx
   template:
     metadata:
-    labels:
+     labels:
       app: nginx
     spec:
       containers:
