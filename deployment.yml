@@ -16,4 +16,5 @@ metadata:
     containers:
     - name: mycontainer
       image: flaskimage
-      containerport: 8080
+      ports:
+       containerport: 8080
