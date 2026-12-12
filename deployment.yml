@@ -15,6 +15,6 @@ metadata:
    spec:
     containers:
     - name: mycontainer
-      image: flaskimage
+      image: 177213405713.dkr.ecr.us-east-1.amazonaws.com/jenkinsecrdemo
       ports:
        containerport: 8080
