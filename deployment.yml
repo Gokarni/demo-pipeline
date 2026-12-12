@@ -3,18 +3,18 @@ apiVersion: apps/v1
 metadata:
  name: mydeploy
  namespace: dev
- spec:
+spec:
   replicas: 2
   selector:
-   matchLabels:
-    app: nginx
+    matchLabels:
+      app: nginx
   template:
-   metadata:
+    metadata:
     labels:
-     app: nginx
-   spec:
-    containers:
-    - name: mycontainer
-      image: 177213405713.dkr.ecr.us-east-1.amazonaws.com/jenkinsecrdemo
-      ports:
-       containerport: 8080
+      app: nginx
+    spec:
+      containers:
+      - name: mycontainer
+        image: 177213405713.dkr.ecr.us-east-1.amazonaws.com/jenkinsecrdemo
+        ports:
+        - containerPort: 8080
