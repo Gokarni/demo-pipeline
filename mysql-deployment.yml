@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: mysql-cont
-        image: mysql
+        image: 177213405713.dkr.ecr.us-east-1.amazonaws.com/mysqlecr
         ports:
         - containerPort: 3306
         env:
