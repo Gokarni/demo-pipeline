@@ -2,7 +2,7 @@ kind: Deployment
 apiVersion: apps/v1
 metadata:
   name: mysql-deploy
-  namespace: flask
+  namespace: dev
 spec:
   replicas: 2
   selector:
